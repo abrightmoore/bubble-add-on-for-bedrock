@@ -1,0 +1,67 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"animations": {
+                "shine": "animation.twf_bmt_bubble_shine"
+            },
+            "scripts": {
+				"initialize" : [
+					"variable.ray1rot = query.bone_rotation('ray1');",
+					"variable.ray2rot = query.bone_rotation('ray2');",
+					"variable.ray3rot = query.bone_rotation('ray3');",
+					"variable.ray4rot = query.bone_rotation('ray4');"
+				],
+				"pre_animation": [
+					"variable.ray1rot.x = variable.ray1rot.x + Math.random(-1,1);",
+					"variable.ray1rot.y = variable.ray1rot.y + Math.random(-1,1);",
+					"variable.ray1rot.z = variable.ray1rot.z + Math.random(-1,1);",
+					"variable.ray2rot.x = variable.ray2rot.x + Math.random(-2,2);",
+					"variable.ray2rot.y = variable.ray2rot.y + Math.random(-2,2);",
+					"variable.ray2rot.z = variable.ray2rot.z + Math.random(-2,2);",
+					"variable.ray3rot.x = variable.ray3rot.x + Math.random(-3,3);",
+					"variable.ray3rot.y = variable.ray3rot.y + Math.random(-3,3);",
+					"variable.ray3rot.z = variable.ray3rot.z + Math.random(-3,3);",
+					"variable.ray4rot.x = variable.ray4rot.x + Math.random(-4,4);",
+					"variable.ray4rot.y = variable.ray4rot.y + Math.random(-4,4);",
+					"variable.ray4rot.z = variable.ray4rot.z + Math.random(-4,4);"					
+				],
+				"animate": [
+					"shine"
+				]
+            },
+			"identifier": "twf_bmt:bubble",
+			"materials": {
+				"default": "entity_beam_additive"
+			},
+			"textures": {
+				"default": "textures/twf/bmt/entity/bubble",
+                "variant_1": "textures/twf/bmt/entity/bubble1",
+                "variant_2": "textures/twf/bmt/entity/bubble2",
+                "variant_3": "textures/twf/bmt/entity/bubble3",
+                "variant_4": "textures/twf/bmt/entity/bubble4",
+                "variant_5": "textures/twf/bmt/entity/bubble5",
+                "variant_6": "textures/twf/bmt/entity/bubble6",
+                "variant_7": "textures/twf/bmt/entity/bubble7",
+                "variant_8": "textures/twf/bmt/entity/bubble8",
+                "variant_9": "textures/twf/bmt/entity/bubble9",
+                "variant_10": "textures/twf/bmt/entity/bubble10",
+                "variant_11": "textures/twf/bmt/entity/bubble11",
+                "variant_12": "textures/twf/bmt/entity/bubble12",
+                "variant_13": "textures/twf/bmt/entity/bubble13",
+                "variant_14": "textures/twf/bmt/entity/bubble14",
+                "variant_15": "textures/twf/bmt/entity/bubble15",
+                "variant_16": "textures/twf/bmt/entity/bubble16"
+			},
+			"geometry": {
+				"default": "geometry.twf_bmt_bubble"
+			},
+			"render_controllers": [
+				"controller.render.twf_bmt_bubble"
+			],
+			"spawn_egg": {
+				"texture": "twf_bmt:bubble"
+			}
+		}
+	}
+}

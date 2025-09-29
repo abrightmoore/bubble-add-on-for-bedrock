@@ -1,0 +1,37 @@
+{
+	"format_version": "1.20.50",
+	"minecraft:item": {
+		"description": {
+			"identifier": "twf_bmt:bubble_helmet",
+			"menu_category": {
+				"category": "equipment",
+				"group": "itemGroup.name.helmet"
+			}
+		},
+		"components": {
+			"minecraft:max_stack_size": 1,
+			"minecraft:icon": {
+				"texture": "twf_bmt:bubble_helmet"
+			},
+			"minecraft:wearable": {
+				"slot": "slot.armor.head",
+				"protection": 2
+			},
+			"minecraft:enchantable": {
+				"slot": "armor_head",
+				"value": 20
+			},
+			"minecraft:durability": {
+				"max_durability": 42
+			},
+			"minecraft:repairable": {
+				"repair_items": [
+					{
+						"items": ["twf_bmt:bubble_liquid"],
+						"repair_amount": 0
+					}
+				]
+			}
+		}
+	}
+}

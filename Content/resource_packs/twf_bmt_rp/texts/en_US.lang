@@ -1,0 +1,130 @@
+pack.name=Bubble by §l§eThe World Foundry§r
+pack.description=Bubble Resource Pack adds Bubble mechanics to your world.
+
+entity.twf_bmt:bubble.name=Bubble
+item.spawn_egg.entity.twf_bmt:bubble.name=Blow Bubble
+item.twf_bmt:guide=Bubble Book
+item.twf_bmt:bubble_helmet=Bubble Helmet
+item.twf_bmt:bubble_sword=Bubble Sword
+item.twf_bmt:bubble_wand=Bubble Wand
+item.twf_bmt:bubble_mixture=Bubble Mix
+item.twf_bmt:bubble_mixture_tnt=Energy Bubble Mix
+item.twf_bmt:bubble_mixture_nrk=Anarchic Bubble Mix
+item.twf_bmt:fan=Bubble Fan
+
+item.twf_bmt:bubble_wand_black=Black Bubble Wand
+item.twf_bmt:bubble_wand_white=White Bubble Wand
+item.twf_bmt:bubble_wand_orange=Orange Bubble Wand
+item.twf_bmt:bubble_wand_magenta=Magenta Bubble Wand
+item.twf_bmt:bubble_wand_lightblue=Light Blue Bubble Wand
+item.twf_bmt:bubble_wand_yellow=Yellow Bubble Wand
+item.twf_bmt:bubble_wand_lime=Lime Bubble Wand
+item.twf_bmt:bubble_wand_pink=Pink Bubble Wand
+item.twf_bmt:bubble_wand_gray=Gray Bubble Wand
+item.twf_bmt:bubble_wand_lightgray=Light Gray Bubble Wand
+item.twf_bmt:bubble_wand_cyan=Cyan Bubble Wand
+item.twf_bmt:bubble_wand_purple=Purple Bubble Wand
+item.twf_bmt:bubble_wand_blue=Blue Bubble Wand
+item.twf_bmt:bubble_wand_brown=Brown Bubble Wand
+item.twf_bmt:bubble_wand_green=Green Bubble Wand
+item.twf_bmt:bubble_wand_red=Red Bubble Wand
+
+action.interact.twf_bmt_dye=Use dye on bubble
+action.interact.twf_bmt_dye_clear=Wash color from bubble
+
+item.spawn_egg.entity.twf_bmt:bubble_payload.name=Place Payload Bubble
+item.spawn_egg.entity.twf_bmt:bubble_energy.name=Place Energy Bubble
+item.spawn_egg.entity.twf_bmt:bubble_payload_tnt_minecart.name=Place TNT Minecart in a Bubble
+item.spawn_egg.entity.twf_bmt:bubble_payload_cave_spider.name=Place Cave Spider in a Bubble
+item.spawn_egg.entity.twf_bmt:bubble_payload_silverfish.name=Place Silverfish in a Bubble
+item.spawn_egg.entity.twf_bmt:bubble_payload_magmacube.name=Place Magma Cube in a Bubble
+item.spawn_egg.entity.twf_bmt:fan_fixed.name=Place a Fixed Fan
+
+item.spawn_egg.entity.twf_bmt:foam.name=Place Bubble Foam
+item.spawn_egg.entity.twf_bmt:bubblecar.name=Inflate a Bubble Car
+
+action.hint.exit.twf_bmt:bubble=Jump or Sneak to dismount this Bubble
+action.hint.exit.twf_bmt:bubblecar=Jump or Sneak to dismount this Bubble Car
+
+twf_bmt:guide_form_contents_title=§l§4Bubble Book§r
+twf_bmt:guide_form_contents_body=Choose a topic to learn about the Bubble Add-On.
+twf_bmt:guide_button_lore=§l§0Lore
+twf_bmt:guide_button_bubble_foam=§l§0Bubble Foam
+twf_bmt:guide_button_bubble=§l§0Bubbles
+twf_bmt:guide_button_bubble_car=§l§0Bubble Car
+twf_bmt:guide_button_bubble_helmet=§l§0Bubble Helmet
+twf_bmt:guide_button_bubble_wand=§l§0Bubble Wand
+twf_bmt:guide_button_bubble_fan=§l§0Bubble Fan
+twf_bmt:guide_button_fan_fixed=§l§0Fixed Fan
+twf_bmt:guide_button_bubble_mixture=§l§0Bubble Mix
+twf_bmt:guide_button_bubble_energy=§l§0Energy Bubble
+twf_bmt:guide_button_bubble_mixture_tnt=§l§0Energy Bubble Mix
+twf_bmt:guide_button_bubble_mixture_nrk=§l§0Anarchic Bubble Mix
+twf_bmt:guide_button_rotten_flesh=Rotten Flesh item
+twf_bmt:guide_button_gunpowder=Gunpowder
+twf_bmt:guide_button_lead=Lead item
+twf_bmt:guide_button_glass_pane=Glass Pane block
+twf_bmt:guide_button_slime=Slime Ball item
+twf_bmt:guide_button_stick=Stick item
+twf_bmt:guide_button_about=About this Add-On
+twf_bmt:guide_button_contents=Return to Contents
+twf_bmt:guide_exit=Close the Book
+
+twf_bmt:guide_form_bubble_fan_title=Bubble Fan
+twf_bmt:guide_form_bubble_fan_body=The Bubble Fan is hand held equipment that when used will force a gust of air around you to move away any Bubbles or Energy Bubbles.%1%1It is crafted using a stick for the handle in the bottom row of a 3x3 crafting grid, and two feathers above the stick like a sword.%1%1When equipped in the main hand, use the Bubble Fan near Bubbles to blow them a short distance away.%1%1If you are riding a bubble you can wave the Bubble Fan to blow the bubble in the direction the wind is currently blowing.
+
+twf_bmt:guide_form_fan_fixed_title=Fixed Fan
+twf_bmt:guide_form_fan_fixed_body=The Fixed Fan is a machine that blows a current of air away from itself in all directions. This moves nearby Bubbles and Energy Bubbles.%1%1It is crafted on a 3x3 crafting grid using four feathers in each corner, and two sticks: one in the center, and one in the middle bottom position.%1%1The Fixed Fan can be used with Bubble Foam placed around it to generate a long-lived shield of bubbles around a location, protecting you from mob harm. It can also be used to drive bubbles in a particular direction, say when using Energy Bubbles in an offensive way.
+
+twf_bmt:guide_form_lore_title=Lore
+twf_bmt:guide_form_lore_body=Once, a long time ago, a hungry Adventurer (much like yourself) tired of chewing flesh harvested from Zombies.%1%1Craving new flavors, they cooked Rotten Flesh in a fire. To their amazement, the oozing liquids formed a type of thick mixture. When they placed it on the ground, giant Bubbles sprang forth and floated away in the breeze.%1%1Bubble Mix had been discovered!%1%1One time the Adventurer was being attacked. Thinking fast, they spread Bubble Foam around and found that Bubbles can be used to neutralize mob attacks by carrying enemies away into the air.%1%1Once, trapped deep in a ravine, the Bubble Mix saved the Adventurer's life by lifting the Adventurer up from the depths.%1%1A time of experiments followed. Many discoveries were made using this exciting new Bubble technology.%1%1Excited by the possibilities, the Adventurer created a Bubble Wand to create bubbles when it is waved. The Bubble Helmet soon followed, and then after many failed attempts, they created a vehicle made from Bubbles to travel the land.%1%1The story of this wondrous discovery has been a closely guarded secret until now. You hold in your hands the original notes about creating and using the Bubble Mix. Take care. This new tool takes seconds to learn, but to become an expert will be the journey of a lifetime... now pop to it!
+
+twf_bmt:guide_form_bubble_mixture_title=Bubble Mix
+twf_bmt:guide_form_bubble_mixture_body=Bubble Mix is created by cooking Rotten Flesh (from killing a Zombie) in a Furnace, Camp Fire, or certain other fires.%1%1Bubble Mix can be used on the ground to create a small cloud of various different sized Bubbles.
+
+twf_bmt:guide_form_bubble_foam_title=Bubble Foam
+twf_bmt:guide_form_bubble_foam_body=Bubble Foam is crafted by combining a Bubble Mix and a Slime Ball.%1%1When used on ground, Bubble Foam leaves a sticky residue that launches natural Bubbles for a time.%1%1Used in combat, Bubble Foam may incapacitate mobs, reducing their numbers.%1%1The Bubble Foam can also be found naturally in Swamp-like areas.
+
+twf_bmt:guide_form_bubble_title=Bubbles
+twf_bmt:guide_form_bubble_body=Bubbles are floating spheres made from Bubble Mix, Bubble Foam, or created by using a Bubble Wand.%1%1Bubbles that are large enough may be mounted to carry you up and over the landscape, blown by random breezes. Large Bubbles can also trap friendly and enemy mobs for a time.%1%1Bubbles will pop naturally after some time, so be careful and carry protection from falling to ensure you can survive if the Bubble you are riding suddenly disappears!%1%1(Tip: A water bucket placed on the ground before you hit is a simple way to prevent taking damage when falling from a great height).%1%1Use colored dye on Bubbles to change the color of Bubbles. You may also wash the color from a Bubble using a Potion.
+
+twf_bmt:guide_form_bubble_car_title=Bubble Car
+twf_bmt:guide_form_bubble_car_body=The Bubble Car is crafted on a 3x3 grid using Bubble Mix and Glass Panes. Place Bubble Mix in all 4 corners, and in the middle. Place Glass Panes in the remaining 4 open positions.%1%1Once crafted, the Bubble Car can seat 2 players, mobs, or combinations of both.%1%1The Bubble Car floats quickly over the landscape, but due its weight it cannot float away. The Bubble Car will not pop, as it has been reinforced by Glass.
+
+twf_bmt:guide_form_bubble_helmet_title=Bubble Helmet
+twf_bmt:guide_form_bubble_helmet_body=The Bubble Helmet is crafted on a 3x3 grid using Bubble Mix. Place Bubble Mix in the shape of a normal helmet, and equip the resulting item to your helmet slot.
+
+twf_bmt:guide_form_bubble_wand_title=Bubble Wand
+twf_bmt:guide_form_bubble_wand_body=The Bubble Wand is crafted on a 3x3 grid using 2xBubble Mix and 1xStick in the shape of a normal sword.%1%1Use the wand to create bubbles.%1%1The wand may also be swung like a weapon but will not create bubbles in this mode.%1%1The Bubble Wand may be combined with color dye on a crafting grid to create a color Bubble Wand that emits colored Bubbles.
+
+twf_bmt:guide_form_rotten_flesh_title=Rotten Flesh item
+twf_bmt:guide_form_rotten_flesh_body=Rotten Flesh is a base game item. It may be dropped by Zombies when killed.%1%1Rotten Flesh can be heated in a fire device (Furnace, Camp Fire, etc.) to create Bubble Mix.
+
+twf_bmt:guide_form_lead_title=Lead item
+twf_bmt:guide_form_lead_body=The Lead is a base game item. Most Bubbles can be leashed. This helps you control them.
+
+twf_bmt:guide_form_slime_title=Slime Ball item
+twf_bmt:guide_form_slime_body=The Slime Ball is a base game item. A Slime Ball crafted with Bubble Mix makes Bubble Foam.
+
+twf_bmt:guide_form_glass_pane_title=Glass Pane block
+twf_bmt:guide_form_glass_pane_body=The Glass Pane is a base game block. The Glass Pane is used to provide structure and permanence to the Bubble Car, which is crafted with alternating Bubble Mix and Glass Panes on a 3x3 crafting grid.
+
+twf_bmt:guide_form_stick_title=Stick item
+twf_bmt:guide_form_stick_body=The Stick is a base game item. The Stick is used as the hilt (or handle) of the Bubble Wand, crafted by placing two Bubble Mix items in a line on top of the Stick. This crafting pattern is the same as for a base game sword.
+
+twf_bmt:guide_form_bubble_energy_title=Energy Bubble
+twf_bmt:guide_form_bubble_energy_body=The Energy Bubble is an explosive that floats for a short while and then explodes, destroying blocks and starting fires.%1%1If griefing is disabled then blocks will not be destroyed and fires will not start.%1%1Create Energy Bubbles using the Energy Bubble Mix.
+
+twf_bmt:guide_form_bubble_mixture_tnt_title=Energy Bubble Mix
+twf_bmt:guide_form_bubble_mixture_tnt_body=The Energy Bubble Mix, when used on a block top surface, will place Energy Bubbles.
+
+twf_bmt:guide_form_bubble_mixture_nrk_title=Anarchic Bubble Mix
+twf_bmt:guide_form_bubble_mixture_nrk_body=The Anarchic Bubble Mix, when used on a block top surface, will place Energy Bubbles containing dangerous mobs and TNT Minecarts.%1%1Created by an evil alchemist a long time ago, the crafting recipe was thought lost forever. Fortunately it has been recorded here as a warning to future adventurers lest they summon a cloud of horrors using Bubble Technology.%1%1To avoid certain doom, never craft the following together:%1%1Bubble Mix%1TNT%1Spider Eye%1Magma Cream%1A Minecart%1Infested Deepslate%1%1You have been warned!
+
+twf_bmt:guide_form_about_title=About
+twf_bmt:guide_form_about_body=This Add-On is by §l§eThe World Foundry§r. Contact the @TheWorldFoundry on most social media platforms. Suggestions and feedback can be forwarded via email to adrian@theworldfoundry.com%1%1With thanks to Jigarbov Productions for kindly assisting with playtesting Bubble.%1%1If you like this, please rate 5-Stars to share the fun with other Players.
+
+twf_bmt:guide_form_gunpowder_title=Gunpowder item
+twf_bmt:guide_form_gunpowder_body=Gunpowder is a base game item. When mixed with Bubble Mix on a crafting grid, Energy Bubble Mix is created.
+
+entity.twf_bmt:fan_fixed.name=Fixed Fan

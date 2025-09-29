@@ -1,0 +1,23 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.twf_bmt_bubble_shine": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"ray1": {
+					"rotation": ["v.ray1rot.x", "v.ray1rot.y", "v.ray1rot.z"]
+				},
+				"ray2": {
+					"rotation": ["v.ray2rot.x", "v.ray2rot.y", "v.ray2rot.z"]
+				},
+				"ray3": {
+					"rotation": ["v.ray3rot.x", "v.ray3rot.y", "v.ray3rot.z"]
+				},
+				"ray4": {
+					"rotation": ["v.ray4rot.x", "v.ray4rot.y", "v.ray4rot.z"]
+				}
+			}
+		}
+	}
+}

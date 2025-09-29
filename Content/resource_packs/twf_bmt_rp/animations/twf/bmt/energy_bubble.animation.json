@@ -1,0 +1,14 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.bubble_energy.shine": {
+			"loop": true,
+			"animation_length": 0.1,
+			"bones": {
+				"inside": {
+					"rotation": ["v.insiderot.x", "v.insiderot.y", "v.insiderot.z"]
+				}
+			}
+		}
+	}
+}

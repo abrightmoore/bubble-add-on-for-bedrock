@@ -1,0 +1,90 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.twf_bmt_bubble_energy.life": {
+			"initial_state": "start",
+			"states": {
+				"start": {
+					"transitions": [
+						{
+							"poppable2": "true"
+						}
+					]
+				},
+				"poppable": {
+					"transitions": [
+						{
+							"pop": "math.random_integer(0, 1000) == 1"
+						},
+						{
+							"dead": "!q.is_alive"
+						}
+					]
+				},				
+				"poppable2": {
+					"transitions": [
+						{
+							"pop": "math.random_integer(0, 2000) == 1"
+						},
+						{
+							"dead": "!q.is_alive"
+						}
+					]
+				},				
+				"pop": {
+					"on_entry": [
+						"/event entity @s twf_bmt:explode",
+						"/execute as @s at @s run playsound random.explode @a[r=32] ~ ~ ~ 1000 1.0 10",
+						"v.random_value = math.random_integer(0, 3);"
+					],
+					"transitions": [
+						{
+							"popped_two": "v.random_value == 1"
+						},
+						{
+							"popped1": "true"
+						}
+					]
+				},
+				"popped1": {
+					"transitions": [
+						{
+							"popped2": "true"
+						}
+					]
+				},
+				"popped2": {
+					"transitions": [
+						{
+							"popped": "true"
+						}
+					]
+				},
+				"popped": {
+					"on_entry": [
+						"/event entity @s twf_bmt:despawn"
+					],
+					"transitions": [
+						{
+							"dead": "!q.is_alive"
+						}
+					]
+				},
+				"popped_two": {
+					"on_entry": [
+						"/summon twf_bmt:bubble",
+						"/summon twf_bmt:bubble"
+					],
+					"transitions": [
+						{
+							"popped1": "true"
+						}
+					]
+				},				
+				"dead": {
+
+				}
+			}
+		}
+	}
+}

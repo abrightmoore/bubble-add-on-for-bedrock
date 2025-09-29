@@ -1,0 +1,37 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"animations": {
+                "spin": "animation.twf_bmt_fan.spin"
+            },
+			"scripts": {
+				"initialize" : [
+					"variable.headrot = query.bone_rotation('head');",
+					"variable.fan1rot = query.bone_rotation('fan1');"
+				],
+				"pre_animation": [
+					"variable.headrot.y = variable.headrot.y + 1;",
+					"variable.fan1rot.z = variable.fan1rot.z - 15;"
+				],
+				"animate": [
+					"spin"
+				]
+            },
+			"identifier": "twf_bmt:fan_fixed",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/twf/bmt/entity/fan_fixed"
+			},
+			"geometry": {
+				"default": "geometry.fan_fixed"
+			},
+			"render_controllers": ["controller.render.default"],
+			"spawn_egg": {
+				"texture": "twf_bmt:fan_fixed"
+			}
+		}
+	}
+}

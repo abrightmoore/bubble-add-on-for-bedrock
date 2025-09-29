@@ -1,0 +1,30 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "twf_bmt:bubble_foam"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "ingredients": [
+            {
+                "item": "twf_bmt:bubble_mixture"
+            },
+			{
+				"item": "minecraft:slime_ball"
+			}
+        ],
+		"unlock": [
+		  {
+			"item": "twf_bmt:bubble_mixture"
+		  },
+		  {
+			"item": "minecraft:slime_ball"
+		  }		  
+		],
+        "result": {
+            "item": "twf_bmt:foam_spawn_egg"
+        }
+    }
+}

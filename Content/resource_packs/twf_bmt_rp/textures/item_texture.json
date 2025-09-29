@@ -1,0 +1,88 @@
+{
+	"texture_data": {
+		"twf_bmt:bubble_book": {
+			"textures": "textures/twf/bmt/items/bubble_book.png"
+		},
+		"twf_bmt:bubble_mixture": {
+			"textures": "textures/twf/bmt/items/bubble_mixture.png"
+		},
+		"twf_bmt:bubble_mixture_energy": {
+			"textures": "textures/twf/bmt/items/bubble_mixture_energy.png"
+		},
+		"twf_bmt:bubble_mixture_nrk": {
+			"textures": "textures/twf/bmt/items/bubble_mixture_nrk.png"
+		},
+		"twf_bmt:bubble_wand": {
+			"textures": "textures/twf/bmt/items/bubble_wand.png"
+		},
+		"twf_bmt:bubble_wand_black": {
+			"textures": "textures/twf/bmt/items/bubble_wand_black.png"
+		},
+		"twf_bmt:bubble_wand_white": {
+			"textures": "textures/twf/bmt/items/bubble_wand_white.png"
+		},
+		"twf_bmt:bubble_wand_orange": {
+			"textures": "textures/twf/bmt/items/bubble_wand_orange.png"
+		},
+		"twf_bmt:bubble_wand_magenta": {
+			"textures": "textures/twf/bmt/items/bubble_wand_magenta.png"
+		},
+		"twf_bmt:bubble_wand_lightblue": {
+			"textures": "textures/twf/bmt/items/bubble_wand_lightblue.png"
+		},
+		"twf_bmt:bubble_wand_yellow": {
+			"textures": "textures/twf/bmt/items/bubble_wand_yellow.png"
+		},
+		"twf_bmt:bubble_wand_lime": {
+			"textures": "textures/twf/bmt/items/bubble_wand_lime.png"
+		},
+		"twf_bmt:bubble_wand_pink": {
+			"textures": "textures/twf/bmt/items/bubble_wand_pink.png"
+		},
+		"twf_bmt:bubble_wand_gray": {
+			"textures": "textures/twf/bmt/items/bubble_wand_gray.png"
+		},
+		"twf_bmt:bubble_wand_lightgray": {
+			"textures": "textures/twf/bmt/items/bubble_wand_lightgray.png"
+		},
+		"twf_bmt:bubble_wand_cyan": {
+			"textures": "textures/twf/bmt/items/bubble_wand_cyan.png"
+		},
+		"twf_bmt:bubble_wand_purple": {
+			"textures": "textures/twf/bmt/items/bubble_wand_purple.png"
+		},
+		"twf_bmt:bubble_wand_blue": {
+			"textures": "textures/twf/bmt/items/bubble_wand_blue.png"
+		},
+		"twf_bmt:bubble_wand_brown": {
+			"textures": "textures/twf/bmt/items/bubble_wand_brown.png"
+		},
+		"twf_bmt:bubble_wand_green": {
+			"textures": "textures/twf/bmt/items/bubble_wand_green.png"
+		},
+		"twf_bmt:bubble_wand_red": {
+			"textures": "textures/twf/bmt/items/bubble_wand_red.png"
+		},		
+		"twf_bmt:bubble_fan": {
+			"textures": "textures/twf/bmt/items/bubble_fan.png"
+		},
+		"twf_bmt:fan_fixed": {
+			"textures": "textures/twf/bmt/items/fan_fixed.png"
+		},
+		"twf_bmt:bubble_car": {
+			"textures": "textures/twf/bmt/items/bubble_car.png"
+		},
+		"twf_bmt:bubble": {
+			"textures": "textures/twf/bmt/items/bubble.png"
+		},
+		"twf_bmt:bubble_energy": {
+			"textures": "textures/twf/bmt/items/bubble_energy.png"
+		},
+		"twf_bmt:bubble_foam": {
+			"textures": "textures/twf/bmt/items/bubble_foam.png"
+		},
+		"twf_bmt:bubble_helmet": {
+			"textures": "textures/twf/bmt/items/bubble_helmet.png"
+		}
+	}
+}

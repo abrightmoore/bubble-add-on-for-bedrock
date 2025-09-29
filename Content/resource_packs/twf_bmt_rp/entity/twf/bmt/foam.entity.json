@@ -1,0 +1,21 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "twf_bmt:foam",
+			"materials": {
+				"default": "entity_beam_additive"
+			},
+			"textures": {
+				"default": "textures/twf/bmt/entity/foam"
+			},
+			"geometry": {
+				"default": "geometry.twf_bmt_foam"
+			},
+			"render_controllers": ["controller.render.default"],
+			"spawn_egg": {
+				"texture": "twf_bmt:bubble_foam"
+			}
+		}
+	}
+}

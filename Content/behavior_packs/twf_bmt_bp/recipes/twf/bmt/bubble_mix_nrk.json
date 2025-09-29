@@ -1,0 +1,54 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "twf_bmt:bubble_mixture_nrk"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "ingredients": [
+            {
+                "item": "twf_bmt:bubble_mixture"
+            },
+			{
+				"item": "minecraft:tnt"
+			},
+			{
+				"item": "minecraft:spider_eye"
+			},
+			{
+				"item": "minecraft:magma_cream"
+			},
+			{
+				"item": "minecraft:minecart"
+			},
+			{
+				"item": "minecraft:infested_deepslate"
+			}			
+        ],
+		"unlock": [
+            {
+                "item": "twf_bmt:bubble_mixture"
+            },
+			{
+				"item": "minecraft:tnt"
+			},
+			{
+				"item": "minecraft:spider_eye"
+			},
+			{
+				"item": "minecraft:magma_cream"
+			},
+			{
+				"item": "minecraft:minecart"
+			},
+			{
+				"item": "minecraft:infested_deepslate"
+			}
+		],
+        "result": {
+            "item": "twf_bmt:bubble_mixture_nrk"
+        }
+    }
+}

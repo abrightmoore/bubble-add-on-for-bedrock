@@ -1,0 +1,35 @@
+{
+	"format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "twf_bmt:fan_recipe"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "#",
+            "#",
+			"P"
+        ],
+        "key": {
+            "#": {
+                "item": "minecraft:feather"
+            },
+            "P": {
+                "item": "minecraft:stick"
+            }			
+        },
+		"unlock": [
+		  {
+			"item": "minecraft:stick"
+		  },
+		  {
+			"item": "minecraft:feather"
+		  }		  
+		],	
+        "result": {
+            "item": "twf_bmt:fan"
+        }
+    }
+}

@@ -1,0 +1,742 @@
+{
+	"format_version": "1.16.100",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "twf_bmt:bubble",
+			"is_spawnable": true,
+			"is_summonable": true,
+			"is_experimental": false,
+            "animations": {
+                "lifecycle": "controller.animation.twf_bmt_bubble.life"
+            },
+            "scripts": {
+                    "animate": [
+                        "lifecycle"
+                    ]
+            }			
+		},
+		"component_groups": {
+			"twf_bmt:color_0": {
+				"minecraft:variant": {
+					"value": 0
+				}
+			},
+			"twf_bmt:color_1": {
+				"minecraft:variant": {
+					"value": 1
+				}
+			},
+			"twf_bmt:color_2": {
+				"minecraft:variant": {
+					"value": 2
+				}
+			},
+			"twf_bmt:color_3": {
+				"minecraft:variant": {
+					"value": 3
+				}
+			},
+			"twf_bmt:color_4": {
+				"minecraft:variant": {
+					"value": 4
+				}
+			},
+			"twf_bmt:color_5": {
+				"minecraft:variant": {
+					"value": 5
+				}
+			},
+			"twf_bmt:color_6": {
+				"minecraft:variant": {
+					"value": 6
+				}
+			},
+			"twf_bmt:color_7": {
+				"minecraft:variant": {
+					"value": 7
+				}
+			},
+			"twf_bmt:color_8": {
+				"minecraft:variant": {
+					"value": 8
+				}
+			},
+			"twf_bmt:color_9": {
+				"minecraft:variant": {
+					"value": 9
+				}
+			},
+			"twf_bmt:color_10": {
+				"minecraft:variant": {
+					"value": 10
+				}
+			},
+			"twf_bmt:color_11": {
+				"minecraft:variant": {
+					"value": 11
+				}
+			},
+			"twf_bmt:color_12": {
+				"minecraft:variant": {
+					"value": 12
+				}
+			},
+			"twf_bmt:color_13": {
+				"minecraft:variant": {
+					"value": 13
+				}
+			},
+			"twf_bmt:color_14": {
+				"minecraft:variant": {
+					"value": 14
+				}
+			},
+			"twf_bmt:color_15": {
+				"minecraft:variant": {
+					"value": 15
+				}
+			},
+			"twf_bmt:color_16": {
+				"minecraft:variant": {
+					"value": 16
+				}
+			},			
+			"twf_bmt:event_despawn": {
+				"minecraft:instant_despawn":{}
+			},
+            "twf_bmt:event_bubble_grow_small": {
+				"minecraft:scale_by_age": {
+					"start_scale": 0.1,
+					"end_scale": 0.6
+				},
+				"minecraft:ageable": {
+				  "duration": 40,
+				  "feed_items": [
+				  ]
+				},			
+				"minecraft:pushable": {
+					"is_pushable": false
+				}
+            },
+			"twf_bmt:event_bubble_grow_medium": {
+				"minecraft:nameable": {
+				},
+				"minecraft:scale_by_age": {
+					"start_scale": 0.4,
+					"end_scale": 1.6
+				},
+				"minecraft:ageable": {
+				  "duration": 40,
+				  "feed_items": [
+				  ]
+				},
+				"minecraft:rideable": {
+				  "pull_in_entities": true,
+				  "seat_count": 1,
+				  "family_types": [
+					"player",
+					"mob",
+					"inanimate",
+					"minecart"
+				  ],
+				  "interact_text": "action.interact.mount",
+				  "seats": {
+					"position": [ 0.0, 0.1, 0.0 ]
+				  }
+				}
+            },
+			"twf_bmt:event_bubble_grow_large": {
+				"minecraft:nameable": {
+				},
+				"minecraft:scale_by_age": {
+					"start_scale": 1.0,
+					"end_scale": 2.0
+				},
+				"minecraft:ageable": {
+				  "duration": 40,
+				  "feed_items": [
+				  ]
+				},
+				"minecraft:rideable": {
+				  "pull_in_entities": true,
+				  "seat_count": 1,
+				  "family_types": [
+					"player",
+					"mob",
+					"inanimate"
+				  ],
+				  "interact_text": "action.interact.mount",
+				  "seats": {
+					"position": [ 0.0, 0.1, 0.0 ]
+				  }
+				}
+            },
+			"twf_bmt:event_bubble_add_rideable": {
+				"minecraft:rideable": {
+				  "pull_in_entities": true,
+				  "seat_count": 1,
+				  "family_types": [
+					"player",
+					"mob",
+					"inanimate"
+				  ],
+				  "interact_text": "action.interact.mount",
+				  "seats": {
+					"position": [ 0.0, 0.1, 0.0 ]
+				  }
+				}
+			},
+			"twf_bmt:event_bubble_pop": {
+				"minecraft:scale_by_age": {
+					"start_scale": 2.0,
+					"end_scale": 2.5
+				},
+				"minecraft:ageable": {
+				  "duration": 2,
+				  "feed_items": [
+				  ]
+				},
+				"minecraft:custom_hit_test": {
+					"hitboxes": [
+						{
+							"height": 0.0, 
+							"pivot": [
+								0, 
+								0.2, 
+								0
+							], 
+							"width": 0.0
+						}
+					]
+				}			
+            }			
+		},
+		"events": {
+			"twf_bmt:bubble_dye_clear": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_0"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_white": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_1"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_orange": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_2"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_magenta": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_3"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_lightblue": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_4"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_yellow": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_5"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_lime": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_6"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_pink": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_7"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_gray": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_8"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_lightgray": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_9"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_cyan": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_10"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_purple": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_11"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_blue": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_12"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_brown": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_13"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_green": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_14"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_red": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_15"
+					]
+				}
+			},
+			"twf_bmt:bubble_dye_black": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:color_16"
+					]
+				}
+			},			
+			"twf_bmt:bubble_add_rideable": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:event_bubble_add_rideable"
+					]
+				}
+			},
+			"twf_bmt:bubble_pop": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:event_bubble_pop"
+					]
+				}			
+			},
+			"twf_bmt:despawn": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:event_despawn"
+					]
+				}
+			},
+			"twf_bmt:bubble_listen_tiny": {
+ 
+			},
+			"twf_bmt:bubble_listen_small": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:event_bubble_grow_small"
+					]
+				}  
+			},
+			"twf_bmt:bubble_listen_medium": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:event_bubble_grow_medium"
+					]
+				}  
+			},
+			"twf_bmt:bubble_listen_large": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:event_bubble_grow_large"
+					]
+				}  
+			}			
+			
+		},
+		"components": {
+			"minecraft:interact": {
+			  "interactions": [
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "potion"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_clear"
+				  },
+				  "use_item": true,
+				  "transform_to_item": "glass_bottle",
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye_clear"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "black_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_black"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "blue_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_blue"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "brown_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_brown"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "cyan_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_cyan"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "gray_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_gray"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "green_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_green"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "light_blue_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_lightblue"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "light_gray_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_light_gray"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "lime_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_lime"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "magenta_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_magenta"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "orange_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_orange"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "pink_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_pink"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "purple_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_purple"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "red_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_red"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "white_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_white"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				},
+				{
+				  "on_interact": {
+					"filters": {
+					  "all_of": [
+						{ "test": "is_family", "subject" : "other", "value" :  "player"},
+						{ "test": "has_equipment", "domain": "hand", "subject": "other", "value": "yellow_dye"}
+					  ]
+					},
+					"event": "twf_bmt:bubble_dye_yellow"
+				  },
+				  "use_item": true,
+				  "play_sounds": "milk",
+				  "interact_text": "action.interact.twf_bmt_dye"
+				}
+			  ]
+			},			
+            "minecraft:skin_id": {"value": 0},
+			"minecraft:variant": {
+				"value": 0
+			},
+            "minecraft:mark_variant": {"value": 0},			
+			"minecraft:scale":{
+				"value": 0.1
+			},
+
+			"minecraft:leashable": {
+				"soft_distance": 4.0,
+				"hard_distance": 6.0,
+				"max_distance": 10.0,
+				"can_be_stolen": true
+			},
+
+			"minecraft:health": {
+				"value": 1,
+				"max": 1
+			},
+			
+			"minecraft:physics": {
+				"has_gravity": true,
+				"has_collision": true
+			},
+			"minecraft:pushable": {
+				"is_pushable": false,
+				"is_pushable_by_piston": false
+			},
+			"minecraft:push_through": {
+				"value": 0.0
+			},
+			
+            "minecraft:damage_sensor": {
+                "triggers": {
+                  "cause": "fall",
+                  "deals_damage": false
+                }
+            },			
+			"minecraft:navigation.float": {	
+                "can_path_over_water": true	
+            },
+            "minecraft:movement.basic": {
+            },
+            "minecraft:jump.static": {
+            },
+			"minecraft:despawn":{
+					"despawn_from_distance": {
+						"max_distance": 128,
+						"min_distance": 32
+					},
+					"despawn_from_chance": true,
+					"despawn_from_inactivity": true,
+					"despawn_from_simulation_edge": true,
+					"min_range_inactivity_timer": 300 ,
+					"min_range_random_chance": 800,
+					"remove_child_entities": false,
+					"filters":{"test": "is_persistent", "value": false}
+			},
+			"minecraft:behavior.float": {
+                "priority": 10
+			},
+			"minecraft:behavior.float_wander": {
+                "xz_dist": 6,
+                "y_dist": 5,
+                "y_offset": 1.5,
+                "random_reselect": false,
+                "float_duration": [ 0.1, 10.35 ]
+			},
+			"minecraft:movement": {
+                "value": 0.01
+			},
+			"minecraft:hurt_on_condition": {
+                "damage_conditions": [
+                  {
+                    "filters": { "test": "in_lava", "subject": "self", "operator": "==", "value": true },
+                    "cause": "lava",
+                    "damage_per_tick": 4
+                  }
+                ]
+			},            
+			"minecraft:breathable": {
+                "total_supply": 15,
+                "suffocate_time": 0
+			},			  
+            "minecraft:can_fly": {},
+            "minecraft:custom_hit_test": {
+                "hitboxes": [
+                    {
+                        "height": 0.3, 
+                        "pivot": [
+                            0, 
+                            0.2, 
+                            0
+                        ], 
+                        "width": 0.3
+                    }
+                ]
+            },
+            "minecraft:type_family": {
+                "family": [ "mob", "nature" ]
+            },        
+            "minecraft:experience_reward": {
+                "on_death": "(0.1)"
+            }, 
+            "minecraft:knockback_resistance": {
+                "value": 0.2
+            },
+			"minecraft:conditional_bandwidth_optimization": {
+				"default_values": {
+				  "max_optimized_distance": 80.0,
+				  "max_dropped_ticks": 5,
+				  "use_motion_prediction_hints": true
+				}				
+			}
+		}
+	}
+}

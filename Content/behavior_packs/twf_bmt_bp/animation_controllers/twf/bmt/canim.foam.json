@@ -1,0 +1,86 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.twf_bmt_foam.life": {
+			"initial_state": "start",
+			"states": {
+				"start": {
+					"on_entry": [
+						"/summon twf_bmt:bubble",
+						"/summon twf_bmt:bubble",
+						"/say hello"
+
+					],
+					"transitions": [
+						{
+							"active": "true"
+						}
+					]
+				},
+				"active": {
+					"transitions": [
+						{
+							"pop": "math.random_integer(0, 2000) == 1"
+						},
+						{
+							"bubble": "math.random_integer(1, 100) <= 2"
+						},
+						{
+							"dead": "!q.is_alive"
+						}
+					]
+				},
+				"bubble": {
+					"on_entry": [
+						"/summon twf_bmt:bubble",
+						"/event entity @s twf_bmt:expand"
+					],
+					"transitions": [
+						{
+							"active": "true"
+						}
+					]
+				},				
+				"pop": {
+					"on_entry": [
+						"/event entity @s twf_bmt:bubble_pop",
+						"/execute as @s at @s run playsound random.pop @a[r=32] ~ ~ ~ 1000 1.0 10",
+						"/particle minecraft:large_explosion ~ ~ ~"
+					],
+					"transitions": [
+						{
+							"popped1": "true"
+						}
+					]
+				},
+				"popped1": {
+					"transitions": [
+						{
+							"popped2": "true"
+						}
+					]
+				},
+				"popped2": {
+					"transitions": [
+						{
+							"popped": "true"
+						}
+					]
+				},
+				"popped": {
+					"on_entry": [
+						"/event entity @s twf_bmt:despawn"
+					],
+					"transitions": [
+						{
+							"dead": "!q.is_alive"
+						}
+					]
+				},
+				"dead": {
+
+				}
+			}
+		}
+	}
+}

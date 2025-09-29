@@ -1,0 +1,45 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "pack.name",
+		"description": "pack.description",
+		"uuid": "b8ca2b6d-d008-6297-3bf7-fad17cbe8a1e",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 21, 1],
+		"pack_scope": "world"
+	},
+	"metadata": {
+		"product_type": "addon",
+		"authors": ["TheWorldFoundry"]
+	},
+	"modules": [
+		{
+			"description": "Behavior",
+			"version": [1, 0, 0],
+			"uuid": "75dcd7f7-7680-cc52-0364-133aa6585fc4",
+			"type": "data"
+		},
+		{
+			"description": "Scripting",
+			"uuid": "9ea4aab5-7856-4268-a268-635829db865a",
+			"version": [1, 0, 0],
+			"type": "script",
+			"language": "javascript",
+			"entry": "scripts/twf/bmt/bubble_v1.js"
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "1.11.0"
+		},
+		{
+			"module_name": "@minecraft/server-ui",
+			"version": "1.1.0"
+		},
+		{
+			"uuid": "d19ca6e1-44c8-5dee-dd3d-d6d38c3374fd",
+			"version": [1, 0, 0]
+		}
+	]
+}

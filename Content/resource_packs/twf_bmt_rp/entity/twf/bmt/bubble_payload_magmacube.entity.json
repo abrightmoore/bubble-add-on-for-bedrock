@@ -1,0 +1,49 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"animations": {
+                "shine": "animation.twf_bmt_bubble_shine"
+            },
+            "scripts": {
+				"initialize" : [
+					"variable.ray1rot = query.bone_rotation('ray1');",
+					"variable.ray2rot = query.bone_rotation('ray2');",
+					"variable.ray3rot = query.bone_rotation('ray3');",
+					"variable.ray4rot = query.bone_rotation('ray4');"
+				],
+				"pre_animation": [
+					"variable.ray1rot.x = variable.ray1rot.x + Math.random(-1,1);",
+					"variable.ray1rot.y = variable.ray1rot.y + Math.random(-1,1);",
+					"variable.ray1rot.z = variable.ray1rot.z + Math.random(-1,1);",
+					"variable.ray2rot.x = variable.ray2rot.x + Math.random(-2,2);",
+					"variable.ray2rot.y = variable.ray2rot.y + Math.random(-2,2);",
+					"variable.ray2rot.z = variable.ray2rot.z + Math.random(-2,2);",
+					"variable.ray3rot.x = variable.ray3rot.x + Math.random(-3,3);",
+					"variable.ray3rot.y = variable.ray3rot.y + Math.random(-3,3);",
+					"variable.ray3rot.z = variable.ray3rot.z + Math.random(-3,3);",
+					"variable.ray4rot.x = variable.ray4rot.x + Math.random(-4,4);",
+					"variable.ray4rot.y = variable.ray4rot.y + Math.random(-4,4);",
+					"variable.ray4rot.z = variable.ray4rot.z + Math.random(-4,4);"					
+				],
+				"animate": [
+					"shine"
+				]
+            },
+			"identifier": "twf_bmt:bubble_payload_magmacube",
+			"materials": {
+				"default": "entity_beam_additive"
+			},
+			"textures": {
+				"default": "textures/twf/bmt/entity/bubble"
+			},
+			"geometry": {
+				"default": "geometry.twf_bmt_bubble"
+			},
+			"render_controllers": ["controller.render.default"],
+			"spawn_egg": {
+				"texture": "twf_bmt:bubble"
+			}
+		}
+	}
+}

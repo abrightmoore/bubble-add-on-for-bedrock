@@ -1,0 +1,198 @@
+{
+	"format_version": "1.16.100",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "twf_bmt:bubble_payload_magmacube",
+			"is_spawnable": false,
+			"is_summonable": true,
+			"is_experimental": false,
+            "animations": {
+                "lifecycle": "controller.animation.twf_bmt_bubble_payload.life"
+            },
+            "scripts": {
+                    "animate": [
+                        "lifecycle"
+                    ]
+            }			
+		},
+		"component_groups": {
+			"twf_bmt:event_despawn": {
+				"minecraft:instant_despawn":{}
+			},
+			"twf_bmt:event_bubble_pop": {
+				"minecraft:scale_by_age": {
+					"start_scale": 2.0,
+					"end_scale": 2.5
+				},
+				"minecraft:ageable": {
+				  "duration": 2,
+				  "feed_items": [
+				  ]
+				},
+				"minecraft:custom_hit_test": {
+					"hitboxes": [
+						{
+							"height": 0.0, 
+							"pivot": [
+								0, 
+								0.2, 
+								0
+							], 
+							"width": 0.0
+						}
+					]
+				}			
+            }			
+		},
+		"events": {
+			"twf_bmt:bubble_pop": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:event_bubble_pop"
+					]
+				}			
+			},
+			"twf_bmt:despawn": {
+				"add": {
+					  "component_groups": [
+						"twf_bmt:event_despawn"
+					]
+				}
+			}			
+		},
+		"components": {
+            "minecraft:skin_id": {"value": 0},
+            "minecraft:mark_variant": {"value": 0},
+			"minecraft:nameable": {
+			},
+			"minecraft:scale_by_age": {
+				"start_scale": 0.6,
+				"end_scale": 2.0
+			},
+			"minecraft:ageable": {
+			  "duration": 2,
+			  "feed_items": [
+			  ]
+			},
+			"minecraft:rideable": {
+			  "pull_in_entities": true,
+			  "seat_count": 1,
+			  "family_types": [
+				"mob",
+				"inanimate",
+				"minecart"
+			  ],
+			  "seats": {
+				"position": [ 0.0, 0.1, 0.0 ]
+			  }
+			},
+			"minecraft:addrider": {
+				"entity_type": "minecraft:magma_cube"
+			},			
+			"minecraft:leashable": {
+				"soft_distance": 4.0,
+				"hard_distance": 6.0,
+				"max_distance": 10.0,
+				"can_be_stolen": true
+			},
+			"minecraft:health": {
+				"value": 1,
+				"max": 1
+			},
+			"minecraft:physics": {
+				"has_gravity": true,
+				"has_collision": true
+			},
+			"minecraft:pushable": {
+				"is_pushable": false,
+				"is_pushable_by_piston": false
+			},
+			"minecraft:push_through": {
+				"value": 0.0
+			},
+			
+            "minecraft:damage_sensor": {
+                "triggers": {
+                  "cause": "fall",
+                  "deals_damage": false
+                }
+            },			
+			"minecraft:navigation.float": {	
+                "can_path_over_water": true	
+            },
+            "minecraft:movement.basic": {
+            },
+            "minecraft:jump.static": {
+            },
+			"minecraft:despawn":{
+					"despawn_from_distance": {
+						"max_distance": 128,
+						"min_distance": 32
+					},
+					"despawn_from_chance": true,
+					"despawn_from_inactivity": true,
+					"despawn_from_simulation_edge": true,
+					"min_range_inactivity_timer": 300 ,
+					"min_range_random_chance": 800,
+					"remove_child_entities": false,
+					"filters":{"test": "is_persistent", "value": false}
+			},
+			"minecraft:behavior.float": {
+                "priority": 10
+			},
+			"minecraft:behavior.float_wander": {
+                "xz_dist": 6,
+                "y_dist": 5,
+                "y_offset": 1.5,
+                "random_reselect": false,
+                "float_duration": [ 0.1, 10.35 ]
+			},
+			"minecraft:movement": {
+                "value": 0.01
+			},
+			"minecraft:hurt_on_condition": {
+                "damage_conditions": [
+                  {
+                    "filters": { "test": "in_lava", "subject": "self", "operator": "==", "value": true },
+                    "cause": "lava",
+                    "damage_per_tick": 4
+                  }
+                ]
+			},            
+			"minecraft:breathable": {
+                "total_supply": 15,
+                "suffocate_time": 0
+			},
+            "minecraft:can_fly": {},
+            "minecraft:custom_hit_test": {
+                "hitboxes": [
+                    {
+                        "height": 0.3, 
+                        "pivot": [
+                            0, 
+                            0.2, 
+                            0
+                        ], 
+                        "width": 0.3
+                    }
+                ]
+            },
+            "minecraft:type_family": {
+                "family": [ "mob", "nature" ]
+            },        
+            "minecraft:experience_reward": {
+                "on_death": "(0.1)"
+            }, 
+            "minecraft:knockback_resistance": {
+                "value": 0.2
+            },
+			"minecraft:conditional_bandwidth_optimization": {
+				"default_values": {
+				  "max_optimized_distance": 80.0,
+				  "max_dropped_ticks": 5,
+				  "use_motion_prediction_hints": true
+				}				
+			}
+		}
+	}
+}
